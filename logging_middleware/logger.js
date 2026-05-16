@@ -1,0 +1,36 @@
+const axios = require("axios");
+require("dotenv").config();
+
+const Log = async (
+  stack,
+  level,
+  packageName,
+  message
+) => {
+  try {
+    await axios.post(
+      "http://4.224.186.213/evaluation-service/logs",
+      {
+        stack,
+        level,
+        package: packageName,
+        message,
+      },
+      {
+        headers: {
+          Authorization: `Bearer ${process.env.TOKEN}`,
+        },
+      }
+    );
+
+    console.log("Log Sent");
+
+  } catch (error) {
+
+    console.log(
+      error.response?.data || "Logging Failed"
+    );
+  }
+};
+
+module.exports = { Log };
