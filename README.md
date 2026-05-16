@@ -113,25 +113,6 @@ http://4.224.186.213/evaluation-service/notifications
 
 ---
 
-# Screenshots
-
-## All Notifications Page
-
-![All Notifications](screenshots/all_notifications.png)
-
----
-
-## Priority Notifications Page
-
-![Priority Notifications](screenshots/priority_notifications.png)
-
----
-
-## Logging Middleware Working
-
-![Logging Middleware](screenshots/log_sent.png)
-
----
 
 # Logging Middleware
 
